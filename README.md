@@ -8,7 +8,8 @@ Note: Café Aether is a fictional concept created for academic demonstration. It
 2. Dhairya Chawla
 3. Sneha Yadav
 4. Meenal
-5. Soumil Batra
+5. Soumil Batra 
+
 📌 Project Objective
 The objective of Café Aether is to design and develop a complete front-end café website that is easy to navigate and works across different screen sizes.
 
