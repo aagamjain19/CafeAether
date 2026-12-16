@@ -3,13 +3,6 @@ CS-1: Café Website Project
 Café Aether is a fictional café website developed as a student web-development project. The project demonstrates the use of HTML, CSS, and JavaScript to create a responsive, interactive, accessible, and visually engaging multi-page website.
 Note: Café Aether is a fictional concept created for academic demonstration. It is not a real café and does not process real orders or payments.
 
-👥 Team Members
-1. Aagam Jain — Team Leader
-2. Dhairya Chawla
-3. Sneha Yadav
-4. Meenal
-5. Soumil Batra 
-
 📌 Project Objective
 The objective of Café Aether is to design and develop a complete front-end café website that is easy to navigate and works across different screen sizes.
 
