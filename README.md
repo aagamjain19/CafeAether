@@ -166,7 +166,6 @@ This project was created for educational purposes to demonstrate front-end web-d
 Project: Café Aether
 Type: Fictional Café Website Prototype
 Year: 2026
-Thank You
 Thank you for reviewing our project.
 
 Café Aether — “Brewed beyond ordinary.” ☕✨
